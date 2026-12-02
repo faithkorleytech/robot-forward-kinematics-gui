@@ -18,7 +18,7 @@ A Python desktop application that computes and visualizes the forward kinematics
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/robot-forward-kinematics-gui.git
+   git clone https://github.com/faithkorleytech/robot-forward-kinematics-gui.git
    cd robot-forward-kinematics-gui
    ```
 
